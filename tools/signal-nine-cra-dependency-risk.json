@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "EU CRA Dependency Risk Report",
+    "publisher": "signal-nine",
+    "description": "Hosted SBOM analysis: per-component OSV vulnerabilities, CISA KEV exploitation, EPSS, end of life, deprecation, license class and OpenSSF Scorecard health, with a scored report, CRA notes and alerts on new risk since the last run.",
+    "website_url": "https://apify.com/signal-nine/cra-dependency-risk",
+    "capabilities": ["SBOM"],
+    "availability": ["SUBSCRIPTION"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["LICENSE_REPORTING", "OUTDATED_COMPONENTS", "POLICY_EVALUATION", "SECURITY_VULNERABILITIES"],
+    "packaging": ["APPLICATION"],
+    "lifecycle": ["BUILD", "POST-BUILD", "OPERATIONS"],
+    "supportedStandards": ["CYCLONEDX", "PACKAGE_URL", "SPDX"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://cyclonedx.org/schema/tool-center-v2.tool.schema.json",
+  "specVersion": "2.0",
+  "tool": {
+    "name": "EU CRA Dependency Risk Report (GitHub Action)",
+    "publisher": "signal-nine",
+    "description": "GitHub Action that sends a CycloneDX or SPDX SBOM to the EU CRA Dependency Risk Report and writes a scored job summary; it can fail the build at a chosen risk level or on new risk since the last run.",
+    "repository_url": "https://github.com/ryandkyle/cra-dependency-risk-action",
+    "capabilities": ["SBOM"],
+    "availability": ["OPEN_SOURCE", "OSI_APPROVED"],
+    "functions": ["ANALYSIS"],
+    "analysis": ["LICENSE_REPORTING", "OUTDATED_COMPONENTS", "POLICY_EVALUATION", "SECURITY_VULNERABILITIES"],
+    "packaging": ["GITHUB_ACTION"],
+    "lifecycle": ["BUILD", "POST-BUILD"],
+    "supportedStandards": ["CYCLONEDX", "PACKAGE_URL", "SPDX"]
+  }
+}
